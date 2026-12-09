@@ -41,8 +41,8 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 <p align="center">
   <img src="./html5.svg" width="95" alt="HTML5" />
   <img src="./css3.svg" width="95" alt="CSS3" />
-  <img src=".s/javascript.svg" width="95" alt="JavaScript" />
-  <img src=".s/php.svg" width="95" alt="PHP" />
+  <img src="./javascript.svg" width="95" alt="JavaScript" />
+  <img src="./php.svg" width="95" alt="PHP" />
   <img src="./mysql.svg" width="95" alt="SQL" />
   <img src="./git.svg" width="95" alt="Git" />
   <img src="./github.svg" width="95" alt="GitHub" />
