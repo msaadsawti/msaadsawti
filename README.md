@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Muhammad Saad - Computer Science Student and Aspiring Web Developer" />
+<img src="./banner.svg" width="100%" alt="Muhammad Saad - Computer Science Student and Aspiring Web Developer" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-7C3AED?style=for-the-badge&labelColor=1e1b4b" alt="Status" />
