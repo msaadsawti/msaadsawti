@@ -42,11 +42,11 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
   <img src="./html5.svg" width="95" alt="HTML5" />
   <img src="./css3.svg" width="95" alt="CSS3" />
   <img src="./javascript.svg" width="95" alt="JavaScript" />
-  <img src="./php.svg" width="95" alt="PHP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="95">
   <img src="./mysql.svg" width="95" alt="SQL" />
   <img src="./git.svg" width="95" alt="Git" />
   <img src="./github.svg" width="95" alt="GitHub" />
-  <img src="./vscode.svg" width="95" alt="VS Code" />
+  <<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="95">
 </p>
 
 ## 🚀 Featured Projects
@@ -54,7 +54,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <img src="./projects/portfolio.svg" width="100%" alt="Portfolio Website" />
+     <img src="./portfolio.svg" width="100%" alt="Portfolio Website">
       <h3>🌐 Portfolio Website</h3>
       <p>A responsive personal website to introduce myself, present my skills and showcase my work.</p>
       <p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
@@ -68,7 +68,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
       <a href="https://github.com/msaadsawti"><b>View project →</b></a>
     </td>
     <td width="33%" valign="top" align="center">
-      <img src="assets/projects/javascript.svg" width="100%" alt="JavaScript Practice" />
+    <img src="./javascript.svg" width="100%" alt="JavaScript Practice">
       <h3>🧩 JavaScript Practice</h3>
       <p>Small exercises and mini-projects created while learning JavaScript.</p>
       <p><code>JavaScript</code> · <code>HTML</code> · <code>CSS</code></p>
