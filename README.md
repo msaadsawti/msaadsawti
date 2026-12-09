@@ -56,7 +56,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 <tr>
 <td width="33%" align="center">
 
-<img src="./portfolio.svg" width="280" height="150">
+<img src="./portfolio.svg" width="280" height="170">
 
 <h3>🌐 Portfolio Website</h3>
 
@@ -72,7 +72,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 
 <td width="33%" align="center">
 
-<img src="./database.svg" width="280" height="150">
+<img src="./database.svg" width="280" height="170">
 
 <h3>🛒 E-commerce Database</h3>
 
@@ -88,7 +88,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 
 <td width="33%" align="center">
 
-<img src="./javascript.svg" width="280" height="150">
+<img src="./javascript.svg" width="280" height="170">
 
 <h3>🧩 JavaScript Practice</h3>
 
