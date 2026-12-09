@@ -88,7 +88,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 
 <td width="33%" align="center">
 
-<img src="./javascript.svg" width="280" height="170">
+<img src="./javascript.svg" width="280" height="200">
 
 <h3>🧩 JavaScript Practice</h3>
 
