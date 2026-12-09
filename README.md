@@ -1,72 +1,112 @@
-<div align="center">Hi there, I'm Muhammad Saad! 👋
+<img src="assets/banner.svg" width="100%" alt="Muhammad Saad - Computer Science Student and Aspiring Web Developer" />
 
-💻 Computer Science Student | Aspiring Web Developer
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-7C3AED?style=for-the-badge&labelColor=1e1b4b" alt="Status" />
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-06B6D4?style=for-the-badge&labelColor=1e1b4b" alt="Focus" />
+  <img src="https://img.shields.io/badge/Open%20To-Collaboration-F59E0B?style=for-the-badge&labelColor=1e1b4b" alt="Open to collaboration" />
+</p>
 
-Welcome to my GitHub profile! I'm learning programming and building projects to improve my development skills.
+<p align="center">
+  <a href="#-about-me">About</a> &nbsp;•&nbsp;
+  <a href="#-tech-stack">Stack</a> &nbsp;•&nbsp;
+  <a href="#-featured-projects">Projects</a> &nbsp;•&nbsp;
+  <a href="#-currently-learning">Learning</a> &nbsp;•&nbsp;
+  <a href="#-lets-connect">Contact</a>
+</p>
 
-</div>---
+## ✨ About Me
 
-👨‍💻 About Me
+<table>
+  <tr>
+    <td width="55%" valign="top">
 
-- 🎓 I'm a Computer Science student (ICS).
-- 🌱 I'm learning HTML, CSS, JavaScript, PHP, and SQL.
-- 🛠️ I'm practising Git and GitHub for version control.
-- 🚀 I enjoy creating websites and learning new technologies.
-- 🎯 My goal is to become a professional software developer.
+I'm a **Computer Science student (ICS)** with a growing passion for web development. I enjoy turning ideas into clean, functional websites, and I'm building a strong foundation across front-end and back-end technologies.
 
-🧰 Skills & Technologies
+My approach is simple: **learn the fundamentals deeply, build real projects, and improve with every commit.** My goal is to become a professional software developer.
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</p>🚀 Featured Projects
+- 🎓 Studying Computer Science (ICS)
+- 🌱 Learning HTML, CSS, JavaScript, PHP and SQL
+- 🛠️ Practising Git and GitHub for version control
+- 🤝 Open to collaboration and feedback
 
-🌐 Personal Portfolio Website
+    </td>
+    <td width="45%" align="center" valign="middle">
+      <img src="assets/about.svg" width="100%" alt="Developer workspace illustration" />
+    </td>
+  </tr>
+</table>
 
-A website to introduce myself, display my skills, and showcase my work.
+## 🧰 Tech Stack
 
-Technologies: HTML, CSS, JavaScript
+<p align="center">
+  <img src="assets/skills/tiles/html5.svg" width="95" alt="HTML5" />
+  <img src="assets/skills/tiles/css3.svg" width="95" alt="CSS3" />
+  <img src="assets/skills/tiles/javascript.svg" width="95" alt="JavaScript" />
+  <img src="assets/skills/tiles/php.svg" width="95" alt="PHP" />
+  <img src="assets/skills/tiles/mysql.svg" width="95" alt="SQL" />
+  <img src="assets/skills/tiles/git.svg" width="95" alt="Git" />
+  <img src="assets/skills/tiles/github.svg" width="95" alt="GitHub" />
+  <img src="assets/skills/tiles/vscode.svg" width="95" alt="VS Code" />
+</p>
 
-🛒 E-commerce Database
+## 🚀 Featured Projects
 
-A practice database project involving customers, orders, and SQL queries.
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <img src="assets/projects/portfolio.svg" width="100%" alt="Portfolio Website" />
+      <h3>🌐 Portfolio Website</h3>
+      <p>A responsive personal website to introduce myself, present my skills and showcase my work.</p>
+      <p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+      <a href="https://github.com/msaadsawti"><b>View project →</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <img src="assets/projects/database.svg" width="100%" alt="E-commerce Database" />
+      <h3>🛒 E-commerce Database</h3>
+      <p>A practice database covering customers, orders and products, with SQL queries.</p>
+      <p><code>SQL</code></p>
+      <a href="https://github.com/msaadsawti"><b>View project →</b></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <img src="assets/projects/javascript.svg" width="100%" alt="JavaScript Practice" />
+      <h3>🧩 JavaScript Practice</h3>
+      <p>Small exercises and mini-projects created while learning JavaScript.</p>
+      <p><code>JavaScript</code> · <code>HTML</code> · <code>CSS</code></p>
+      <a href="https://github.com/msaadsawti"><b>View project →</b></a>
+    </td>
+  </tr>
+</table>
 
-Technologies: SQL
+<sub>💡 Replace each <code>https://github.com/msaadsawti</code> link with the direct URL of that project's repository.</sub>
 
-🧩 JavaScript Practice
+## 📚 Currently Learning
 
-Small exercises and projects created while learning JavaScript.
+| Front-end | Back-end & Data | Workflow |
+|:---|:---|:---|
+| 📱 Responsive web design | 🐘 PHP fundamentals | 🔀 Git & GitHub workflows |
+| ⚡ JavaScript programming | 🗃️ SQL queries & database management | 🧠 Problem solving |
 
-Technologies: JavaScript, HTML, CSS
+## 🎯 Goals
 
-«Note: Add links to your actual project repositories when they are available.»
+- Build useful and creative projects
+- Improve my programming and problem-solving skills
+- Collaborate with other developers
+- Grow into a professional software developer
 
-📚 Currently Learning
+## 🤝 Let's Connect
 
-- Responsive web design
-- JavaScript programming
-- PHP fundamentals
-- SQL queries and database management
-- Git and GitHub workflows
+<p align="center">
+  <a href="https://github.com/msaadsawti">
+    <img src="https://img.shields.io/badge/GitHub-msaadsawti-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <!-- Add when ready:
+  <a href="https://www.linkedin.com/in/your-username">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  -->
+</p>
 
-🎯 My Goals
-
-- Build useful and creative projects.
-- Improve my programming and problem-solving skills.
-- Collaborate with other developers.
-- Continue learning and grow into a professional developer.
-
-📫 Connect With Me
-
-- GitHub: "@msaadsawti" (https://github.com/msaadsawti)
-
----
-
-<div align="center">⭐ Thanks for visiting my profile!
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />

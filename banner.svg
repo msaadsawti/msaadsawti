@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f0c29"/><stop offset="0.55" stop-color="#302b63"/><stop offset="1" stop-color="#24243e"/></linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.10"/></pattern>
+<style>
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'Consolas','Courier New',monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cur{animation:blink 1s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.fl{animation:float 4s ease-in-out infinite}
+.fl2{animation:float 5s ease-in-out infinite;animation-delay:.8s}
+</style>
+</defs>
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect width="1200" height="320" fill="url(#dots)"/>
+<circle cx="1080" cy="40" r="140" fill="#7c3aed" opacity="0.18"/>
+<circle cx="120" cy="320" r="120" fill="#06b6d4" opacity="0.14"/>
+
+<text x="70" y="112" class="m" font-size="22" fill="#a78bfa">&lt;hello world /&gt;</text>
+<text x="70" y="178" class="f" font-size="64" font-weight="800" fill="url(#name)">Muhammad Saad</text>
+<text x="70" y="222" class="f" font-size="24" fill="#c7d2fe">Computer Science Student  •  Aspiring Web Developer</text>
+<rect x="70" y="244" width="120" height="4" rx="2" fill="#7c3aed"/>
+<rect x="196" y="244" width="40" height="4" rx="2" fill="#06b6d4"/>
+<text x="70" y="285" class="m" font-size="18" fill="#94a3b8">$ building projects, one commit at a time<tspan class="cur" fill="#a78bfa">_</tspan></text>
+
+<g transform="translate(50,0)"><g class="fl">
+<rect x="700" y="55" width="420" height="215" rx="16" fill="#12102b" stroke="#4c46a8" stroke-width="2"/>
+<rect x="700" y="55" width="420" height="38" rx="16" fill="#1e1b4b"/>
+<rect x="700" y="77" width="420" height="16" fill="#1e1b4b"/>
+<circle cx="726" cy="74" r="6" fill="#ef4444"/><circle cx="747" cy="74" r="6" fill="#f59e0b"/><circle cx="768" cy="74" r="6" fill="#22c55e"/>
+<text x="910" y="79" class="m" font-size="13" fill="#94a3b8">developer.js</text>
+<g class="m" font-size="17">
+<text x="725" y="122" fill="#c084fc">const</text><text x="782" y="122" fill="#e2e8f0">me</text><text x="808" y="122" fill="#94a3b8">=</text><text x="826" y="122" fill="#e2e8f0">{</text>
+<text x="750" y="150" fill="#7dd3fc">role</text><text x="795" y="150" fill="#94a3b8">:</text><text x="810" y="150" fill="#86efac">"CS Student"</text><text x="915" y="150" fill="#94a3b8">,</text>
+<text x="750" y="178" fill="#7dd3fc">learning</text><text x="835" y="178" fill="#94a3b8">:</text><text x="850" y="178" fill="#86efac">"Web Dev"</text><text x="930" y="178" fill="#94a3b8">,</text>
+<text x="750" y="206" fill="#7dd3fc">goal</text><text x="795" y="206" fill="#94a3b8">:</text><text x="810" y="206" fill="#86efac">"Software Dev"</text><text x="925" y="206" fill="#94a3b8">,</text>
+<text x="725" y="234" fill="#e2e8f0">};</text>
+</g>
+</g></g>
+<g class="fl2">
+<rect x="1070" y="262" width="96" height="40" rx="12" fill="#7c3aed"/><text x="1118" y="289" text-anchor="middle" class="m" font-size="20" font-weight="700" fill="#fff">&lt;/&gt;</text>
+</g>
+<g class="fl">
+<rect x="1040" y="14" width="84" height="38" rx="12" fill="#06b6d4"/><text x="1082" y="40" text-anchor="middle" class="m" font-size="19" font-weight="700" fill="#0f172a">{ }</text>
+</g>
+</svg>

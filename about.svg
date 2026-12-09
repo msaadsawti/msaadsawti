@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="380" viewBox="0 0 520 380">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12102b"/><stop offset="1" stop-color="#1b1745"/></linearGradient>
+<style>.m{font-family:Consolas,'Courier New',monospace}.f{font-family:'Segoe UI',Arial,sans-serif}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.a{animation:fl 4s ease-in-out infinite}.b{animation:fl 5s ease-in-out infinite;animation-delay:1s}</style>
+</defs>
+<rect width="520" height="380" rx="24" fill="url(#bg)"/>
+<circle cx="440" cy="70" r="90" fill="#7c3aed" opacity="0.25"/>
+<circle cx="70" cy="320" r="80" fill="#06b6d4" opacity="0.18"/>
+<!-- laptop -->
+<rect x="110" y="70" width="300" height="190" rx="14" fill="#0b0920" stroke="#6366f1" stroke-width="3"/>
+<rect x="124" y="84" width="272" height="162" rx="6" fill="url(#scr)"/>
+<g class="m" font-size="13">
+<text x="138" y="110" fill="#c084fc">&lt;html&gt;</text>
+<text x="152" y="130" fill="#7dd3fc">&lt;body&gt;</text>
+<text x="166" y="150" fill="#86efac">&lt;h1&gt;Hello!&lt;/h1&gt;</text>
+<text x="166" y="170" fill="#fbbf24">style="responsive"</text>
+<text x="152" y="190" fill="#7dd3fc">&lt;/body&gt;</text>
+<text x="138" y="210" fill="#c084fc">&lt;/html&gt;</text>
+</g>
+<rect x="138" y="222" width="90" height="6" rx="3" fill="#7c3aed"/>
+<path d="M80 262 H440 L420 290 Q418 296 410 296 H110 Q102 296 100 290 Z" fill="#4338ca"/>
+<rect x="215" y="262" width="90" height="8" rx="4" fill="#312e81"/>
+<!-- coffee -->
+<rect x="420" y="300" width="40" height="36" rx="6" fill="#f8fafc"/><path d="M460 308 q16 0 16 14 q0 12 -16 12" fill="none" stroke="#f8fafc" stroke-width="5"/>
+<rect x="426" y="306" width="28" height="6" rx="3" fill="#a16207"/>
+<!-- floating chips -->
+<g class="a"><rect x="30" y="60" width="72" height="38" rx="10" fill="#e34f26"/><text x="66" y="85" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#fff">HTML</text></g>
+<g class="b"><rect x="420" y="100" width="64" height="38" rx="10" fill="#1572b6"/><text x="452" y="125" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#fff">CSS</text></g>
+<g class="a"><rect x="24" y="200" width="56" height="38" rx="10" fill="#f7df1e"/><text x="52" y="225" text-anchor="middle" class="f" font-size="17" font-weight="800" fill="#111">JS</text></g>
+<g class="b"><rect x="40" y="290" width="60" height="38" rx="10" fill="#777bb4"/><text x="70" y="315" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#fff">PHP</text></g>
+<g class="a"><rect x="430" y="210" width="62" height="38" rx="10" fill="#4479a1"/><text x="461" y="235" text-anchor="middle" class="f" font-size="16" font-weight="700" fill="#fff">SQL</text></g>
+</svg>
