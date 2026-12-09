@@ -31,7 +31,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 
     </td>
     <td width="45%" align="center" valign="middle">
-      <img src="assets/about.svg" width="100%" alt="Developer workspace illustration" />
+      <img src="./about.svg" width="100%" alt="Developer workspace illustration" />
     </td>
   </tr>
 </table>
