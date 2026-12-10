@@ -67,7 +67,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
       <a href="https://github.com/msaadsawti"><b>View project →</b></a>
     </td>
     <td width="33%" valign="top" align="center">
-     <img src="./javascript-project.svg" width="280" height="170">
+     <img src="./javascript-project.svg" width="280" alt="JavaScript Practice" />
       <h3>🧩 JavaScript Practice</h3>
       <p>Small exercises and mini-projects created while learning JavaScript.</p>
       <p><code>JavaScript</code> · <code>HTML</code> · <code>CSS</code></p>
