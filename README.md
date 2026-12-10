@@ -73,7 +73,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 </td>
 
 <td width="33%" align="center">
-<img src="./javascript.svg" width="300" height="160" alt="JavaScript Practice">
+<img src="./javascript-project.svg" width="280" height="170">
 <h3>🧩 JavaScript Practice</h3>
 <p>Small exercises and mini-projects created while learning JavaScript.</p>
 <b>JavaScript · HTML · CSS</b>
