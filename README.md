@@ -49,60 +49,21 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
   <img src="./vscode.svg" width="90" height="90">
 </p>
 
+\<h2>🚀 Featured Projects\</h2>
 
-<h2>🚀 Featured Projects</h2>
+\<table> \<tr> \<td width="33%" align="center"> \<img src="./portfolio.svg" width="100%" height="160">\<br> \<h3>🌐 Portfolio Website\</h3> \<p>A responsive personal website to introduce myself, present my skills and showcase my work.\</p> \<b>HTML · CSS · JavaScript\</b>\<br>\<br> \<a href="YOUR_PORTFOLIO_LINK">View Project →\</a> \</td>
 
-<table>
-<tr>
-<td width="33%" align="center">
+\<td width="33%" align="center"> \<img src="./database.svg" width="100%" height="160">\<br> \<h3>🛒 E-commerce Database\</h3> \<p>A practice database covering customers, orders and products, with SQL queries.\</p> \<b>SQL · Database\</b>\<br>\<br> \<a href="YOUR_DATABASE_LINK">View Project →\</a> \</td>
 
-<img src="./portfolio.svg" width="270" height="170">
-
-<h3>🌐 Portfolio Website</h3>
-
-<p>A responsive personal website to introduce myself, present my skills and showcase my work.</p>
-
-<b>HTML · CSS · JavaScript</b>
-
-<br><br>
-
-<a href="#">View Project →</a>
-
-</td>
-
-<td width="33%" align="center">
-
-<img src="./database.svg" width="270" height="170">
-
-<h3>🛒 E-commerce Database</h3>
-
-<p>A practice database covering customers, orders and products, with SQL queries.</p>
-
-<b>SQL · Database</b>
-
-<br><br>
-
-<a href="#">View Project →</a>
-
-</td>
-
-<td width="33%" align="center">
-
-<img src="./javascript-project.svg" width="270" height="170">
-
-<h3>🧩 JavaScript Practice</h3>
-
-<p>Small exercises and mini-projects created while learning JavaScript.</p>
-
-<b>JavaScript · HTML · CSS</b>
-
-<br><br>
-
-<a href="#">View Project →</a>
-
-</td>
-</tr>
-</table>
+\<td width="33%" align="center">
+\<img src="./javascript.svg" width="100%" height="160">\<br>
+\<h3>🧩 JavaScript Practice\</h3>
+\<p>Small exercises and mini-projects created while learning JavaScript.\</p>
+\<b>JavaScript · HTML · CSS\</b>\<br>\<br>
+\<a href="YOUR_JAVASCRIPT_LINK">View Project →\</a>
+\</td>
+\</tr>
+\</table>
 
 <sub>💡 Replace each <code>https://github.com/msaadsawti</code> link with the direct URL of that project's repository.</sub>
 
