@@ -39,16 +39,15 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="./html5.svg" width="95" alt="HTML5" />
-  <img src="./css3.svg" width="95" alt="CSS3" />
-  <img src="./javascript.svg" width="95" alt="JavaScript" />
-  <img src="./php.svg" width="95" alt="PHP" />
-  <img src="./mysql.svg" width="95" alt="SQL" />
-  <img src="./git.svg" width="95" alt="Git" />
-  <img src="./github.svg" width="95" alt="GitHub" />
-  <img src="./vscode.svg" width="95" alt="VS Code" />
+  <img src="./html5.svg" width="90" height="90">
+  <img src="./css3.svg" width="90" height="90">
+  <img src="./javascript.svg" width="90" height="90">
+  <img src="./php.svg" width="90" height="90">
+  <img src="./mysql.svg" width="90" height="90">
+  <img src="./git.svg" width="90" height="90">
+  <img src="./github.svg" width="90" height="90">
+  <img src="./vscode.svg" width="90" height="90">
 </p>
-
 ## 🚀 Featured Projects
 
 <table>
