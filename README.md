@@ -46,7 +46,7 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
   <img src="./mysql.svg" width="90" height="90">
   <img src="./git.svg" width="90" height="90">
   <img src="./github.svg" width="90" height="90">
-  <img src="./vscode.svg" width="90" height="90">
+  <img src="./vscode.svg" width="90" height="150">
 </p>
 ## 🚀 Featured Projects
 
