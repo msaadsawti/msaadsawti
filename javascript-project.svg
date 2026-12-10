@@ -8,7 +8,7 @@ viewBox="0 0 600 300">
 </linearGradient>
 </defs>
 
-<rect width="600" height="300" rx="25" fill="url(#bg)"/>
+<rect width="900" height="300" rx="25" fill="url(#bg)"/>
 
 <rect x="210" y="35" width="180" height="180"
 rx="12" fill="#f7df1e"/>
