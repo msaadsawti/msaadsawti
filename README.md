@@ -108,4 +108,4 @@ My approach is simple: **learn the fundamentals deeply, build real projects, and
   -->
 </p>
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
+<img src="./footer.svg" width="100%" alt="Thanks for visiting" />
